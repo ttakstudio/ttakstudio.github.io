@@ -19,7 +19,7 @@
   .summary { background:var(--bg); border-radius:12px; padding:14px 16px; margin:16px 0 8px; }
   .summary ul { margin:6px 0 0; padding-left:20px; }
   table { width:100%; border-collapse:collapse; font-size:14px; margin:8px 0; }
-  th, td { border:1px solid var(--line); padding:8px; text-align:left; vertical-align:top; }
+  th, td { border:1px solid var(--line); padding:8px; text-align:left; vertical-align:top; overflow-wrap:anywhere; }
   th { background:var(--bg); width:32%; font-weight:600; }
   ul, ol { padding-left:22px; }
   a { color:var(--teal); }
@@ -128,7 +128,7 @@
   <li><strong>무엇을 하나요</strong>: 이용자가 쓴 계획서를 읽고 "다시 볼 곳"을 질문 형태로 알려 줍니다. 계획서를 대신 써 주지 않습니다.</li>
   <li><strong>언제 보내나요</strong>: 이용자가 'AI 첨언 받기'를 누를 때에만 보냅니다. 처음 누를 때 이 내용을 보여 주고 동의를 받습니다. 동의하지 않아도 셀프 점검표 등 다른 기능은 모두 쓸 수 있습니다.</li>
   <li><strong>AI 학습에 쓰이나요</strong>: 운영자는 이용자 글을 AI 학습에 쓰지 않습니다. Anthropic은 API로 받은 입력과 출력을 기본적으로 모델 학습에 쓰지 않는다고 밝히고 있습니다(<a href="https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training">Anthropic 안내</a>). 그래서 따로 거부 절차가 필요하지 않습니다.</li>
-  <li><strong>얼마나 보관되나요</strong>: 운영자는 저장하지 않습니다. Anthropic은 API 입력과 출력을 받은 날부터 30일 안에 자동으로 지우며, 이용 정책 위반으로 자동 분류된 경우 최대 2년까지, 법적 의무가 있는 경우 그 기간 동안 보관할 수 있다고 밝히고 있습니다(<a href="https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-commercial-api-data">Anthropic 안내</a>).</li>
+  <li><strong>얼마나 보관되나요</strong>: 운영자는 저장하지 않습니다. Anthropic은 API 입력과 출력을 받은 날부터 30일 안에 자동으로 지우며, 이용 정책 위반으로 자동 분류된 경우 입력과 출력은 최대 2년(분류 점수는 최대 7년)까지, 법적 의무가 있는 경우 그 기간 동안 보관할 수 있다고 밝히고 있습니다(<a href="https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-commercial-api-data">Anthropic 안내</a>).</li>
   <li><strong>답이 이상하면</strong>: AI 첨언은 틀리거나 부적절할 수 있으며, 합격이나 선정을 약속하지 않습니다. 이상한 답을 받으면 첨언 결과 화면 아래 '이상한 답 알리기'로 바로 알려 주세요. 살펴보고 필요하면 기능을 고칩니다. 누가 보냈는지 저장하지 않아 답장은 드릴 수 없으니, 답을 받고 싶으면 아래 문의처로 메일을 보내 주세요.</li>
 </ul>
 
@@ -145,12 +145,12 @@
   <tr><th>이전 항목</th><td>이용자가 쓴 사업계획서 글, 재검토 때 이전 첨언 항목</td></tr>
   <tr><th>이전 시기와 방법</th><td>이용자가 'AI 첨언 받기'를 누를 때, 운영자 서버를 거쳐 암호화된 인터넷 통신(HTTPS)으로 전송</td></tr>
   <tr><th>이용 목적</th><td>AI 첨언 생성</td></tr>
-  <tr><th>보유·이용 기간</th><td>받은 날부터 30일 이내 삭제(이용 정책 위반으로 분류된 경우 최대 2년, 법적 의무가 있는 경우 그 기간)</td></tr>
+  <tr><th>보유·이용 기간</th><td>받은 날부터 30일 이내 삭제(이용 정책 위반으로 분류된 경우 입력과 출력은 최대 2년, 분류 점수는 최대 7년, 법적 의무가 있는 경우 그 기간)</td></tr>
 </table>
 
 <h3>② Cloudflare, Inc. (서버 운영)</h3>
 <table>
-  <tr><th>이전받는 자·연락처</th><td>Cloudflare, Inc. · privacyquestions@cloudflare.com</td></tr>
+  <tr><th>이전받는 자·연락처</th><td>Cloudflare, Inc. · privacyquestions@<wbr>cloudflare.com</td></tr>
   <tr><th>이전 국가</th><td>미국 회사이며, 요청은 Cloudflare가 여러 나라에서 운영하는 서버 가운데 이용자와 가까운 곳에서 처리될 수 있습니다.</td></tr>
   <tr><th>이전 항목</th><td>가린 질문 글과 단계 번호, '이상한 답 알리기'로 보낸 이유와 가린 메모, AI 첨언 요청(서버를 지나가기만 하고 저장하지 않음), 해시 처리한 기기 번호와 월별 횟수, 접속 주소(IP, 횟수 세기에만 쓰고 저장 안 함. 새 공고 받기에서는 운영자가 쓰지 않음)</td></tr>
   <tr><th>이전 시기와 방법</th><td>이용자가 질문이나 '이상한 답 알리기'를 보내거나 AI 첨언을 요청할 때, 그리고 앱이 새 공고를 받을 때(6시간에 한 번), 암호화된 인터넷 통신(HTTPS)으로 전송</td></tr>
